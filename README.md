@@ -4,6 +4,6 @@ I build production AI agent infrastructure end to end: multi-runtime inference, 
 
 
 [Nex Copilot](https://nex-t1.ai) ·
-[GitHub](https://github.com/Eldergenix)
-[HuggingFace](https://huggingface.co/eldergenix)
+[GitHub](https://github.com/Eldergenix) ·
+[HuggingFace](https://huggingface.co/eldergenix) ·
 [Portfolio](https://eldergenix.com)
